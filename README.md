@@ -15,6 +15,8 @@
   <img src="https://img.shields.io/badge/Continuous-Learning-2563EB?style=flat-square" alt="Continuous Learning" />
 </p>
 
+<p>🌐 <a href="https://www.luosiyu.com"><strong>个人网站 · Personal Website</strong></a> · luosiyu.com</p>
+
 </div>
 
 ---
@@ -37,8 +39,8 @@ I am a product manager who starts with real user needs and business goals, and t
 - 🤖 正在使用 ChatGPT、Codex 和 Cursor 探索 AI 辅助开发  
   Exploring AI-assisted development with ChatGPT, Codex, and Cursor.
 
-- 🌱 从零学习编程，希望逐步具备独立开发和维护产品的能力  
-  Learning programming from the ground up to independently build and maintain products.
+- 🌱 正在持续学习编程与 AI 辅助开发，希望逐步具备独立设计、开发和维护产品的能力  
+  Continuously learning programming and AI-assisted development to independently design, build, and maintain products.
 
 ---
 
