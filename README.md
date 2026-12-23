@@ -1,113 +1,66 @@
 <div align="center">
 
-# Hi, I'm 师钰 / Shiyu 👋
+# Hi, I'm 师钰 / Shiyu Luo 👋
 
-### 产品经理 · AI 应用实践者 · 独立开发学习中
-### Product Manager · AI Product Explorer · Indie Maker in Progress
+### 产品经理 · AI 独立开发者
+### Product Manager · AI-Powered Indie Developer
 
-**把真实业务问题，转化为清晰、好用、能够持续迭代的产品。**  
-**Turning real business problems into clear, useful, and continuously evolving products.**
+把复杂需求转化为清晰、好用、可持续迭代的产品。<br>
+Turning complex requirements into clear, useful, and evolving products.
 
-<p>
-  <img src="https://img.shields.io/badge/Product-Strategy-4F46E5?style=flat-square" alt="Product Strategy" />
-  <img src="https://img.shields.io/badge/UX-Design-7C3AED?style=flat-square" alt="UX Design" />
-  <img src="https://img.shields.io/badge/AI-Assisted%20Development-10A37F?style=flat-square" alt="AI-assisted development" />
-  <img src="https://img.shields.io/badge/Continuous-Learning-2563EB?style=flat-square" alt="Continuous Learning" />
-</p>
-
-<p>🌐 <a href="https://www.luosiyu.com"><strong>个人网站 · Personal Website</strong></a> · luosiyu.com</p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-luosiyu.com-4F46E5?style=flat-square)](https://www.luosiyu.com/)
+[![Product Design](https://img.shields.io/badge/Product-Design-7C3AED?style=flat-square)](https://www.luosiyu.com/)
+![AI-Assisted Development](https://img.shields.io/badge/AI--Assisted-Development-10A37F?style=flat-square)
 
 </div>
 
----
-
 ## 关于我 · About Me
 
-我是一名产品经理，习惯从真实用户需求和业务目标出发，推动产品从想法走向落地。
+从视觉与交互设计走向产品管理，再到独立产品开发。关注真实用户需求与复杂业务规则，结合 AI 编程工具，把需求、设计、开发、测试和上线交付串成完整流程。
 
-I am a product manager who starts with real user needs and business goals, and turns ideas into practical products.
+From visual and interaction design to product management and independent product development, I combine product thinking with AI-assisted engineering to turn ideas into working software.
 
-- 🧭 负责需求分析、产品规划、交互设计、测试验收与持续迭代  
-  Responsible for requirement analysis, product planning, interaction design, testing, acceptance, and continuous iteration.
+- **产品与业务 · Product & Business** — 商城、库存、会员、营销与后台管理系统；business workflows, e-commerce, inventory, membership and admin systems.
+- **设计与体验 · Design & UX** — 产品原型、交互、视觉设计与用户体验；prototyping, interaction design, visual design and usability.
+- **开发与交付 · Build & Deliver** — AI 协作开发、功能测试、版本管理、部署及迭代；AI-assisted development, testing, version control, deployment and iteration.
 
-- 🧩 熟悉商城、商品、库存、营销活动、积分和后台管理等业务场景  
-  Experienced in e-commerce, product management, inventory, campaigns, loyalty points, and admin systems.
+## 代表作品 · Selected Work
 
-- 🎨 具备 UI、交互、原型、动效和内容表达能力  
-  Skilled in UI design, interaction design, prototyping, motion, and product communication.
+| 作品 / Product | 简介 / What it does |
+| --- | --- |
+| [有用怪 · Youyongguai](https://www.luosiyu.com/en/products/youyongguai) | 微信小程序，集合图片、PDF 和日常实用工具。 / Everyday utilities in a WeChat Mini Program. |
+| [归屿 · Guiyu](https://www.luosiyu.com/en/products/guiyu) | 可自由探索、互动的海边虚拟之家。 / An interactive 3D seaside home. |
+| [文档版本管理工作台 · Document Version Workspace](https://www.luosiyu.com/en/products/document-version-workspace) | Markdown 多版本管理与差异对比。 / Markdown revision tracking and comparison. |
+| [英语跟读小屋 · English Reading House](https://www.luosiyu.com/en/products/english-reading-house) | 面向家庭的双语学习卡与跟读练习。 / Bilingual flashcards and reading practice for families. |
+| [宙见 · Zhoujian](https://www.luosiyu.com/en/products/zhoujian) | 可交互的 3D 太阳系探索与科普工具。 / Interactive 3D Solar System exploration. |
+| [跃界 · Upbound](https://www.luosiyu.com/en/games/upbound) | 轻量 Roguelite 平台跳跃网页游戏。 / A casual roguelite platformer. |
 
-- 🤖 正在使用 ChatGPT、Codex 和 Cursor 探索 AI 辅助开发  
-  Exploring AI-assisted development with ChatGPT, Codex, and Cursor.
+更多可体验的产品、工具与游戏：**[luosiyu.com](https://www.luosiyu.com/)**
 
-- 🌱 正在持续学习编程与 AI 辅助开发，希望逐步具备独立设计、开发和维护产品的能力  
-  Continuously learning programming and AI-assisted development to independently design, build, and maintain products.
-
----
-
-## 我擅长的事情 · What I Do
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📋 产品设计 · Product Design</h3>
-      <p>梳理业务流程、用户角色、状态规则和边界场景，把模糊想法转化为可执行方案。</p>
-      <p>Mapping workflows, user roles, states, and edge cases to turn vague ideas into actionable product plans.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧠 复杂需求拆解 · Requirement Analysis</h3>
-      <p>处理跨模块依赖、权限、库存、活动和数据一致性问题，减少遗漏与返工。</p>
-      <p>Breaking down cross-module dependencies, permissions, inventory, campaigns, and data consistency to reduce gaps and rework.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>✨ 体验与表达 · UX & Communication</h3>
-      <p>关注信息层级、交互反馈、视觉细节和文案，让产品更容易理解和使用。</p>
-      <p>Improving information hierarchy, feedback, visual details, and copy so products feel easier to understand and use.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🤖 AI 协作开发 · AI-Assisted Building</h3>
-      <p>通过清晰的需求、任务拆解和验收标准，与 AI 编程工具协作完成产品实现。</p>
-      <p>Working with AI coding tools through clear requirements, scoped tasks, and practical acceptance criteria.</p>
-    </td>
-  </tr>
-</table>
-
----
-
-## 正在学习 · Currently Learning
+## 技术与工作流 · Tools & Workflow
 
 <p>
-  <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift" />
-  <img src="https://img.shields.io/badge/macOS-AppKit-000000?style=flat-square&logo=apple&logoColor=white" alt="macOS AppKit" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Vue-42B883?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue" />
+  <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/WeChat-Mini%20Program-07C160?style=flat-square&logo=wechat&logoColor=white" alt="WeChat Mini Program" />
 </p>
 
-我的目标不是成为只会写代码的人，而是成为一个能够独立完成产品设计、开发、测试和迭代的人。
+结合 ChatGPT、Codex、OpenCode 与 DeepSeek 等工具开展产品设计、编码协作和质量验收，关注可维护性、数据安全和实际交付。
 
-My goal is not simply to write code, but to independently design, build, test, and continuously improve complete products.
+I work with AI coding tools to design, build and verify products, with an emphasis on maintainability, data security and practical delivery.
 
----
+## 产品原则 · Product Principles
 
-## 我的产品原则 · Product Principles
-
-```text
-先解决真实问题，再增加功能。
-Solve real problems before adding more features.
-
-先把规则说清楚，再开始开发。
-Clarify the rules before development begins.
-
-让复杂留在系统里，把简单留给用户。
-Keep complexity inside the system and simplicity for the user.
-
-每一次迭代，都应该让产品更清晰一点。
-Every iteration should make the product a little clearer.
-```
+- 先解决真实问题，再增加功能。 / Solve real problems before adding features.
+- 先明确业务规则，再开展开发。 / Clarify business rules before building.
+- 让复杂留在系统里，把简单留给用户。 / Keep complexity in the system and simplicity for the user.
+- 用真实体验和验收结果检验每次迭代。 / Validate every iteration through real use and testing.
 
 <div align="center">
 
-### 持续创造，持续学习。 · Keep building. Keep learning. 🚀
+持续创造，持续迭代。 · Keep building, keep improving.
 
 </div>
